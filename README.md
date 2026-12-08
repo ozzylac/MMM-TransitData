@@ -1,6 +1,6 @@
 # MMM-TransitData
 
-A [MagicMirror²](https://magicmirror.builders/) module that shows live public transport departures for 18 networks across Europe, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
+A [MagicMirror²](https://magicmirror.builders/) module that shows live public transport departures for 17 networks across Europe, powered by [TransitData API](https://transitdata-api.ozzylac.workers.dev/docs-en).
 
 **Supported networks:** Norway, Finland, Sweden, Czechia, Germany (trains), London, Vienna, Lisbon, Zagreb, and in France: Montpellier, Toulon, Bordeaux, Rennes, Nantes, Nice, Angers, Toulouse.
 

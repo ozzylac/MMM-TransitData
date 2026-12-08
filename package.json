@@ -1,7 +1,7 @@
 {
   "name": "mmm-transitdata",
   "version": "1.0.0",
-  "description": "MagicMirror² module: live public transport departures for 18 European networks via TransitData API",
+  "description": "MagicMirror² module: live public transport departures for 17 European networks via TransitData API",
   "main": "MMM-TransitData.js",
   "keywords": ["magicmirror", "transit", "departures", "public transport", "bus", "train", "tram"],
   "repository": { "type": "git", "url": "https://github.com/ozzylac/MMM-TransitData.git" },
