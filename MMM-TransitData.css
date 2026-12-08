@@ -1,0 +1,40 @@
+.transitdata .td-title {
+  margin-top: 8px;
+  border-bottom: 1px solid #444;
+  text-align: left;
+}
+
+.transitdata .td-table {
+  border-collapse: collapse;
+}
+
+.transitdata .td-table td {
+  padding: 1px 6px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.transitdata .td-line {
+  font-weight: bold;
+}
+
+.transitdata .td-dir {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transitdata .td-time {
+  text-align: right;
+}
+
+.transitdata .td-delay {
+  color: #f55;
+  font-size: 0.8em;
+}
+
+.transitdata .td-canceled .td-line,
+.transitdata .td-canceled .td-dir {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
